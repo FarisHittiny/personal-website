@@ -377,12 +377,13 @@
 
 /* Short muted demo loop inside a project entry. */
 .demo {
-  margin: 6px 0 0;
-  width: min(100%, 420px);
+  margin: 4px 0 0;
+  width: min(100%, 400px);
 }
 
+/* Portrait clips get the same on-screen height as the 16:9 ones (225px). */
 .demo.tall {
-  width: min(100%, 240px);
+  width: min(100%, 180px);
 }
 
 .demo video {
