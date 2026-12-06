@@ -24,7 +24,7 @@ export const BALL_START = { x: 0, z: 2.5 } as const;
 export const HEADLINES: readonly Headline[] = [
   { id: "aramco", number: "99.8%", label: "Aramco", tabLabel: "extraction accuracy",
     target: "x-aramco", flash: "x-aramco", howLead: "How it was measured.",
-    how: "Measured by validation pipelines on anonymized datasets, against 8+ years of production billing data.",
+    how: "Scored on a hand-labeled, anonymized test set. The pipeline also checks every bill by adding up its line items against the invoice total.",
     pad: { x: -9, z: -1.5 },
     card: { kicker: "Aramco · Summer 2026", title: "AI invoice extraction covering 500+ active corporate lines", links: [] } },
   { id: "rag", number: "0.90", label: "Catalog RAG", tabLabel: "recall@5, from 0.61",

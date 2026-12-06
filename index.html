@@ -92,7 +92,7 @@
           <button type="button" data-tab="eartags" aria-pressed="false"><b data-num="eartags">89.6%</b><span data-tab-label="eartags">mAP@0.5</span></button>
           <button type="button" data-tab="wins" aria-pressed="false"><b data-num="wins">Top 10</b><span data-tab-label="wins">of 200+ teams</span></button>
         </div>
-        <p class="how" id="numbers-how" aria-live="polite"><b>How it was measured.</b> Measured by validation pipelines on anonymized datasets, against 8+ years of production billing data.</p>
+        <p class="how" id="numbers-how" aria-live="polite"><b>How it was measured.</b> Scored on a hand-labeled, anonymized test set. The pipeline also checks every bill by adding up its line items against the invoice total.</p>
       </section>
 
       <section id="about">
@@ -105,15 +105,16 @@
           </picture>
           <div class="prose">
             <p>I'm a computer engineering senior at <strong>Texas A&amp;M</strong>, graduating May 2027. I spent summer 2026 as an AI/ML engineering intern at <strong>Aramco</strong>, where I modernized an internal telecom expense platform and added AI invoice extraction to it.</p>
-            <p>Before that I did computer vision research on ear-tag detection in field video. I also built a course catalog RAG system with its own eval harness. I like figuring things out where there's no playbook, then putting a number on the result.</p>
+            <p>Before that I did computer vision research on ear-tag detection in field video. I also built a course catalog RAG system with its own eval harness, and this fall I wrote the firmware for an ESP32 radar tracker and built a full-stack bookstore on my own. I like figuring things out where there's no playbook, then putting a number on the result.</p>
             <p>Off the clock it's pickleball, pickup soccer, and any live match I can get to.</p>
           </div>
         </div>
         <dl class="skills">
-          <div><dt>Languages</dt><dd>Python, C, C++, C#, JavaScript, SQL, Bash, Verilog, MATLAB</dd></div>
+          <div><dt>Languages</dt><dd>Python, C, C++, C#, Java, JavaScript, SQL, Bash, Verilog, MATLAB</dd></div>
           <div><dt>LLMs &amp; retrieval</dt><dd>RAG, LLM evaluation, LLM-as-judge, BM25, sentence-transformers, Azure OpenAI, OpenAI API</dd></div>
           <div><dt>Machine learning</dt><dd>PyTorch, YOLOv8, Detectron2, OpenCV, scikit-learn, NumPy, networkx</dd></div>
-          <div><dt>Software &amp; cloud</dt><dd>.NET, FastAPI, React, PostgreSQL, SQL Server, Git, Linux, Docker, GitHub Actions, AWS, Copilot Studio</dd></div>
+          <div><dt>Software &amp; cloud</dt><dd>.NET, FastAPI, Flask, React, PostgreSQL, MySQL, MongoDB, SQL Server, Git, Linux, Docker, GitHub Actions, AWS, Copilot Studio</dd></div>
+            <div><dt>Embedded &amp; hardware</dt><dd>RISC-V, LiteX/VexRiscv, Zephyr RTOS, Verilator, ESP32, UART, SPI</dd></div>
         </dl>
       </section>
 
@@ -125,7 +126,8 @@
             <div class="body">
               <h3>AI/ML Engineering Intern · Aramco</h3>
               <span class="sub">Digital &amp; Information Technology, Houston</span>
-              <p>Modernized Cellbill Manager, an internal telecom expense platform (C#, .NET, Entity Framework Core, SQL Server), and added AI invoice extraction on Azure OpenAI for AT&amp;T, Verizon and T-Mobile bills covering 500+ active corporate lines. Validation pipelines on anonymized datasets measured 99.8% extraction accuracy against 8+ years of production billing data. Halved a bulk employee-status refresh (6.5 to 3.3 minutes) by benchmarking HR API concurrency and capping parallel lookups at 12. Co-captained a 6-person capstone on an AI interview scheduling agent (Copilot Studio, SAP SuccessFactors), presented to the executive board; it won the Excellence in Teamwork Award. Also prototyped agents on Salesforce Agentforce.</p>
+              <p>I was the only developer on Cellbill Manager, an internal telecom expense app (C#, .NET, Entity Framework Core, SQL Server) that tracks 500+ corporate phone lines. I modernized it and added invoice extraction on Azure OpenAI for AT&amp;T, Verizon and T-Mobile bills, which scored 99.8% on a hand-labeled, anonymized test set. I also rebuilt its AI assistant on function calling over three scoped data tools, behind one orchestrator with rate limits, quotas and fail-closed access by cost center, and fixed all 26 issues from a security audit.</p>
+              <p>Outside the app, I halved a bulk employee-status refresh (6.5 to 3.3 minutes) by benchmarking HR API concurrency and capping parallel lookups at 12, and prototyped agents on Salesforce Agentforce. On the capstone, I co-captained a 6-person team that designed an AI interview scheduling agent (Copilot Studio, SAP SuccessFactors). We demoed it to Aramco Americas executives, placed 3rd, and won the Excellence in Teamwork Award.</p>
               <ul class="tags"><li>Azure OpenAI</li><li>C#</li><li>.NET</li><li>Entity Framework Core</li><li>SQL Server</li><li>Copilot Studio</li><li>Salesforce Agentforce</li></ul>
               <picture class="shot">
                 <source srcset="/img/awards-960.avif" type="image/avif" />
@@ -139,7 +141,7 @@
             <div class="body">
               <h3>AI/ML Undergraduate Research Assistant · Texas A&amp;M</h3>
               <span class="sub">Disease Management in Animal Systems</span>
-              <p>Benchmarked 10+ deep learning models for ear-tag detection in continuous field video; the best reached 89.6% mAP@0.5. Labeled 10,000+ images, automated preprocessing on Slurm, and led an 11-person team presenting at the 2025 Undergraduate Research Expo.</p>
+              <p>Benchmarked 10+ deep learning models for ear-tag detection in continuous field video; the best reached 89.6% mAP@0.5. Labeled 10,000+ images, automated preprocessing on Slurm, and led our team's presentation at the 2025 Undergraduate Research Expo.</p>
               <ul class="tags"><li>PyTorch</li><li>YOLOv8</li><li>Detectron2</li><li>OpenCV</li><li>Slurm</li></ul>
               <picture class="shot">
                 <source srcset="/img/eartag-960.avif" type="image/avif" />
@@ -164,11 +166,29 @@
               <p class="more"><a href="/catalog-rag/">Try the live demo <span class="arrow" aria-hidden="true">→</span></a><a href="https://github.com/FarisHittiny/catalog-rag">Code on GitHub <span class="arrow" aria-hidden="true">↗</span></a></p>
             </div>
           </article>
+            <article class="entry" id="x-bookstore">
+              <div class="thumb" aria-hidden="true">37 ms</div>
+              <div class="body">
+                <h3>Online Bookstore</h3>
+                <p>A full-stack bookstore I built on my own for CSCE 310. Three REST services (Java and Flask, 22 endpoints) sit on MySQL for accounts and orders and MongoDB for the book catalog, with JavaFX apps for customers and managers.</p>
+                <span class="stat">Median API response 2 s → 37 ms · 51 of 51 API checks pass</span>
+                <ul class="tags"><li>Java</li><li>Python</li><li>Flask</li><li>MySQL</li><li>MongoDB</li><li>JavaFX</li></ul>
+              </div>
+            </article>
+            <article class="entry" id="x-radar">
+              <div class="thumb" aria-hidden="true">24 GHz</div>
+              <div class="body">
+                <h3>mmWave Radar Presence Tracker</h3>
+                <p>A through-wall presence tracker for CSCE 462, built with one teammate. I wrote all the ESP32 firmware: UART parsers for two 24 GHz mmWave radars, multi-person tracking, and a sprite-buffered SPI display at about 20 fps. I also did the wiring and bring-up, including tracking down a dead UART pin on one radar.</p>
+                <span class="stat">Detects a person standing still at 3 m · tracks movement to about 4 m</span>
+                <ul class="tags"><li>ESP32</li><li>C++</li><li>UART</li><li>SPI</li></ul>
+              </div>
+            </article>
           <article class="entry" id="x-pos">
             <div class="thumb" aria-hidden="true">POS</div>
             <div class="body">
               <h3>Boba Shop Point-of-Sale System</h3>
-              <p>A full-stack POS built in a 6-person Agile team for CSCE 331. I owned the customer React frontend, OAuth login, and a Gemini chatbot.</p>
+              <p>A full-stack POS built in a 6-person Agile team for CSCE 331. I owned the customer React frontend, OAuth login, and a Gemini chatbot that answers menu, price and topping questions from the store's database.</p>
               <ul class="tags"><li>React</li><li>Node.js</li><li>Express</li><li>PostgreSQL</li><li>OAuth</li></ul>
             </div>
           </article>
@@ -195,12 +215,12 @@
       <section id="wins">
         <h2 class="label">Wins and leadership</h2>
         <ul class="rows">
-          <li id="w-teamwork"><strong>Excellence in Teamwork Award</strong><span class="yr">2026</span><span class="d">Aramco, for a 6-person capstone presented to the executive board.</span></li>
+          <li id="w-teamwork"><strong>Excellence in Teamwork Award</strong><span class="yr">2026</span><span class="d">Aramco, for a 6-person capstone we demoed to the executive board. We placed 3rd.</span></li>
           <li id="w-tidal"><strong>Top 10 of 200+ teams</strong><span class="yr">2024</span><span class="d">Tidal Hackathon.</span></li>
-          <li id="w-expo"><strong>Undergraduate Research Expo</strong><span class="yr">2025</span><span class="d">Led an 11-person team presentation at Texas A&amp;M.</span></li>
-          <li id="w-asa"><strong>Membership and Fundraising Chair</strong><span class="yr">2026 to now</span><span class="d">Arab Student Association, 500+ members.</span></li>
+          <li id="w-expo"><strong>Undergraduate Research Expo</strong><span class="yr">2025</span><span class="d">Led our team's poster presentation at Texas A&amp;M.</span></li>
+          <li id="w-asa"><strong>Membership and Fundraising Chair</strong><span class="yr">2026 to now</span><span class="d">Arab Student Association, 500+ members. Raised $5,800 through two Good Bull Fund rounds and profit-share nights with local businesses.</span></li>
           <li id="w-aaaea"><strong>Technical Outreach</strong><span class="yr">2026 to now</span><span class="d">Arab American Association of Engineers and Architects.</span></li>
-          <li id="w-vfs"><strong>External Relations</strong><span class="yr">2026 to now</span><span class="d">Vertical Flight Society.</span></li>
+          <li id="w-vfs"><strong>External Relations</strong><span class="yr">2026 to now</span><span class="d">Vertical Flight Society. Recruiting investors and industry judges for A3M, a new collegiate eVTOL competition.</span></li>
         </ul>
       </section>
 
