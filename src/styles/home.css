@@ -375,6 +375,25 @@
   background: var(--panel);
 }
 
+/* Short muted demo loop inside a project entry. */
+.demo {
+  margin: 6px 0 0;
+  width: min(100%, 420px);
+}
+
+.demo.tall {
+  width: min(100%, 240px);
+}
+
+.demo video {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: var(--r-s);
+  border: 1px solid var(--line);
+  background: var(--panel);
+}
+
 .stat {
   font-size: 14px;
   font-weight: 600;

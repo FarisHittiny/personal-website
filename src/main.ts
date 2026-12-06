@@ -173,3 +173,13 @@ initContact();
 
 const year = document.getElementById("year");
 if (year) year.textContent = String(new Date().getFullYear());
+
+/* ============ Demo loops ============ */
+/* Reduced motion: no autoplay; show controls so the visitor can play it. */
+if (reduce) {
+  document.querySelectorAll<HTMLVideoElement>(".demo video").forEach((v) => {
+    v.removeAttribute("autoplay");
+    v.pause();
+    v.controls = true;
+  });
+}
